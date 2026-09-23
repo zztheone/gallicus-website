@@ -29,7 +29,7 @@ Puteaux, 92800
 France
 
 Contact :
-- Email : contact@gallicus.fr
+- Email : contact@gallicus.org
 - Site web : https://gallicus.org
 
 Réseaux sociaux :
@@ -270,7 +270,7 @@ Oui. Les solutions Gallicus sont conçues pour évoluer avec les besoins du clie
 
 ## Contact
 
-Email : contact@gallicus.fr
+Email : contact@gallicus.org
 
 Adresse :
 Gallicus

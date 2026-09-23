@@ -7,7 +7,7 @@
 - Nom : Gallicus
 - Secteur : Automatisation intelligente et IA vocale
 - Adresse : 131 rue Gerhard, Puteaux, 92800, France
-- Email : contact@gallicus.fr
+- Email : contact@gallicus.org
 - Site web : https://gallicus.org
 - LinkedIn : https://www.linkedin.com/company/gallicus-si
 
