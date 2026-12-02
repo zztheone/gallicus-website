@@ -1,0 +1,65 @@
+/* La Synthèse : le courant (hors des textes) transporte la matière ; photos pour les services. */
+:root{--accent:#FBBF24}
+#matiere{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+main{position:relative;z-index:1}
+.fil{position:absolute;left:0;top:0;width:100%;z-index:0;pointer-events:none;overflow:visible}
+.fil path{fill:none}.fil-fond{stroke:#2b2b2b;stroke-width:1.5}.fil-vif{stroke:var(--accent);stroke-width:2}.fil-halo{stroke:var(--accent);stroke-width:12;opacity:.13}
+main>section>*{position:relative;z-index:1}main>section{background:transparent!important}
+/* Mesure des textes à leur place finale, sans le décalage d'apparition */
+.mesure .rv,.mesure .animate-on-scroll,.mesure .animate-item{transform:none!important;transition:none!important}
+/* Les éclairs des séparateurs dorment, le courant les réveille */
+main>.relative svg{fill:#4a4a4a;transition:fill .3s,filter .3s}main>.relative .z-50.allume svg{fill:#FBBF24;filter:drop-shadow(0 0 7px #FBBF24)}
+main>.relative .z-50{transition:border-color .3s}main>.relative .z-50.allume{border-color:#FBBF24}
+/* Services : panneaux photo. L'espace sous le titre laisse le courant rejoindre le milieu. */
+.s-services .h2{text-align:center;margin:0 auto 150px}
+.pans{display:flex;flex-direction:column;gap:14px;position:relative}
+.pans::before{content:"";position:absolute;left:50%;top:-9px;width:16px;height:16px;margin-left:-8px;border-radius:50%;border:2px solid #4a4a4a;background:#000;z-index:2;transition:.4s}
+.pans.vive::before{border-color:var(--accent);background:var(--accent);box-shadow:0 0 28px var(--accent)}
+.pan{position:relative;overflow:hidden;border-radius:26px;min-height:430px;background:#111;isolation:isolate}
+.pan::after{content:"";position:absolute;left:0;right:0;bottom:0;height:4px;background:var(--accent);box-shadow:0 0 22px var(--accent);transform:scaleX(var(--charge,0));transform-origin:0 0}
+.pan-img{position:absolute;inset:0;z-index:-1}.pan-img img{width:100%;height:100%;object-fit:cover;filter:saturate(.55) contrast(1.02);transition:transform 1.2s var(--ease),filter .8s}
+.pan-img::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.25) 10%,rgba(0,0,0,.9) 88%)}
+.pan-nom{position:absolute;left:26px;right:18px;bottom:26px;margin:0;font-weight:300;font-size:25px;line-height:1.15;letter-spacing:-.02em;opacity:0}
+.pan-in{position:absolute;left:0;right:0;bottom:0;padding:34px}.pan-in p{color:#e3dfda;line-height:1.6;max-width:46ch;margin:0 0 20px}.pan-in .pan-v{color:var(--accent);margin:0 0 6px}.pan-in .pan-t{font-weight:300;font-size:clamp(27px,2.9vw,40px);line-height:1.1;letter-spacing:-.02em;color:#fff;margin:0 0 12px;text-wrap:balance}
+@media(min-width:1024px){.pans{flex-direction:row;height:580px}.pan{flex:1;min-width:0;min-height:0;transition:flex .8s var(--ease);cursor:pointer}.pan.on{flex:2.9;cursor:default}
+.pan-in{width:min(620px,100%);opacity:0;transform:translateY(22px);visibility:hidden;transition:opacity .25s,transform .25s,visibility .25s}.pan.on .pan-in{opacity:1;transform:none;visibility:visible;transition:opacity .6s .3s,transform .8s .3s var(--ease),visibility 0s .3s}.pan-nom{opacity:1;transition:opacity .4s .25s}.pan.on .pan-nom{opacity:0;transition:opacity .15s}.pan.on img{filter:none;transform:scale(1.04)}}
+@media(max-width:1023px){.s-services .h2{margin-bottom:44px}.pans::before{display:none}.pan-img img{filter:none}}
+/* Process : le courant se défait en points, qui dessinent le désordre, l'anneau puis l'écran */
+.scenes{height:calc(var(--n)*62vh + 70vh)}
+.colle{position:sticky;top:64px;height:calc(100vh - 64px);display:flex;flex-direction:column;justify-content:center;overflow:hidden}.colle>.boite{width:100%}
+.sc-cadre{display:grid;gap:30px;width:100%;align-items:center}
+.sc-gauche{position:relative;z-index:2;min-width:0}.sc-gauche .badge{margin-bottom:14px}
+.sc-titre{font-weight:300;font-size:clamp(20px,1.9vw,26px);line-height:1.25;color:#b9b5b0;margin:0 0 30px;letter-spacing:-.01em}.sc-titre br{display:none}
+.sc-pile{display:grid}.sc{grid-area:1/1;opacity:0;visibility:hidden;transform:translateY(46px);filter:blur(10px);transition:opacity .45s,transform .7s var(--ease),filter .45s,visibility .45s}
+.sc.passe{transform:translateY(-46px)}.sc.on{opacity:1;visibility:visible;transform:none;filter:none}
+.sc h3{font-weight:300;font-size:clamp(38px,4.8vw,70px);line-height:1;letter-spacing:-.035em;margin:0 0 24px;text-wrap:balance}.sc .lead{margin:0 0 28px}
+.sc-pas{display:flex;gap:8px;margin-top:40px}.sc-pas i{height:3px;width:44px;background:#333;border-radius:3px;transition:.4s}.sc-pas i.on{background:var(--accent);width:78px}
+.ancre{position:relative;min-height:300px;width:100%}
+.pr-noms{position:absolute;left:50%;top:50%;opacity:0;transition:opacity .5s}.scenes[data-k="1"] .pr-noms{opacity:1;transition:opacity .7s .5s}
+.pn{position:absolute;left:calc(var(--x)*var(--r,180px));top:calc(var(--y)*var(--r,180px));white-space:nowrap;font-size:17px;color:#777;transition:color .4s}.pn.on{color:#fff}
+.pn-c{transform:translate(-50%,-250%)}.pn-d{transform:translate(26px,-50%)}.pn-g{transform:translate(calc(-100% - 26px),-50%)}
+.pr-noms em{position:absolute;transform:translate(-50%,-50%);white-space:nowrap;font-style:normal;font-weight:300;font-size:clamp(20px,2.4vw,34px);letter-spacing:-.02em}
+@media(min-width:1024px){.sc-cadre{grid-template-columns:1fr 1fr;gap:40px}.ancre{height:min(560px,64vh)}}
+@media(max-width:1023px){.sc-cadre .ancre{order:-1;min-height:36vh}.sc h3{font-size:36px}.sc-titre{margin-bottom:14px}.pn{font-size:12px}.pn-d{transform:translate(12px,-50%)}.pn-g{transform:translate(calc(-100% - 12px),-50%)}}
+.et-ligne{list-style:none;margin:0;padding:70px 0 110px;display:grid;gap:26px}@media(min-width:900px){.et-ligne{grid-template-columns:repeat(5,1fr)}}
+.et-ligne b{display:block;font-weight:500;padding-bottom:12px;margin-bottom:12px;border-bottom:1px solid #444}.et-ligne span{font-size:14px;line-height:1.55;color:var(--texte)}
+.mots .m{display:inline-block;opacity:0;filter:blur(12px);transform:translateX(var(--dx));transition:opacity .5s,filter .6s,transform .75s var(--ease);transition-delay:calc(var(--k)*75ms)}
+.mots.joue .m,.sc.on .mots .m{opacity:1;filter:none;transform:none}html:not(.js) .mots .m{opacity:1}
+/* Sans JavaScript, les trois temps du process se lisent à la suite */
+html:not(.js) .scenes{height:auto}html:not(.js) .colle{position:static;height:auto}html:not(.js) .sc{grid-area:auto;opacity:1;visibility:visible;transform:none;filter:none}
+/* Bénéfices : les noms ont leur fond, le courant passe derrière */
+.v4 #benefices .orb-coeur{background:var(--accent);box-shadow:0 0 50px rgba(251,191,36,.7)}
+.v4 .orb-nom{background:#000;padding:3px 9px;border-radius:99px}.v4 .orb-piste{z-index:1}
+main [data-cal-link].charge{box-shadow:0 0 0 1px var(--accent),0 0 60px rgba(251,191,36,.6)!important;background:var(--accent)!important}
+/* Pourquoi choisir Gallicus : le manifeste (choix du 2026-12-01) */
+.pq-tete{text-align:center;margin-bottom:64px}.pq-tete .h2{margin-bottom:10px}
+/* D : le manifeste, les mots s'allument au défilement */
+.pq-d{max-width:1000px;margin:0 auto}
+.pd-texte{margin:0;font-weight:300;font-size:clamp(28px,4.2vw,54px);line-height:1.18;letter-spacing:-.025em;text-wrap:pretty}
+.pd-m{color:rgba(255,255,255,.16);transition:color .35s}.pd-m.on{color:#fff}
+.pd-signes{list-style:none;margin:64px 0 0;padding:0;display:grid;gap:22px}@media(min-width:900px){.pd-signes{grid-template-columns:repeat(3,1fr)}}
+.pd-signes li{border-top:2px solid var(--accent);padding-top:18px}.pd-signes b{display:block;font-weight:500;font-size:18px}.pd-signes span{color:var(--texte);font-size:15px}
+
+@media(max-width:640px){.pq-var{border-radius:22px}}
+.sc h3{font-size:clamp(34px,4.1vw,60px)}
+.pr-fin{height:110px}

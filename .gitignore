@@ -20,3 +20,27 @@ take_screenshot.js
 CLAUDE.md
 SEO-DOCUMENTATION.md
 SEO-PROGRESS.md
+
+# Outillage et méthode de travail, jamais publiés
+CLAUDE.local.md
+AGENTS.md
+.claude/
+.mcp.json
+PROGRESS.md
+plans/
+maquettes/
+SEO/
+
+# Secrets
+.env
+.env.*
+*.pem
+*.key
+credentials*
+
+# Outils locaux de contrôle (puppeteer installé à la main, hors du site publié)
+package-lock.json
+
+# Captures de travail, jamais publiées
+doc_reference/DevTools*
+doc_reference/SCR*

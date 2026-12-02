@@ -1,7 +1,7 @@
 {
   "name": "gallicus-website",
   "version": "1.0.0",
-  "description": "Gallicus - Agence française d'automatisation intelligente et IA vocale",
+  "description": "Gallicus : audit du système d'information, automatisation et logiciel sur mesure",
   "private": true,
   "dependencies": {
     "@vercel/analytics": "^1.6.1"

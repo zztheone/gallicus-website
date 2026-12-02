@@ -1,7 +1,7 @@
 {
-  "name": "Gallicus - Automatisation Intelligente",
+  "name": "Gallicus : audit, automatisation et logiciel sur mesure",
   "short_name": "Gallicus",
-  "description": "Agence française d'automatisation intelligente et IA vocale",
+  "description": "Société française d'audit du système d'information, d'automatisation et de logiciels sur mesure",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#000000",

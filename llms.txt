@@ -1,77 +1,50 @@
 # Gallicus
 
-> Gallicus est une agence française d'automatisation intelligente et d'IA vocale, basée à Puteaux (92). Elle conçoit des solutions sur mesure pour optimiser les processus métier des PME françaises : automatisation de workflows et agent téléphonique IA.
+> Gallicus est une société française de conseil, d'automatisation et de création de logiciels sur mesure, basée à Puteaux (92). Elle part des process métier des PME et ETI : audit du système d'information, automatisation sur mesure, logiciel sur mesure.
 
-## Informations Entreprise
+## Informations entreprise
 
 - Nom : Gallicus
-- Secteur : Automatisation intelligente et IA vocale
-- Adresse : 131 rue Gerhard, Puteaux, 92800, France
-- Email : contact@gallicus.org
-- Site web : https://gallicus.org
+- Adresse : 131 rue Gerhard, 92800 Puteaux, France
+- E-mail : contact@gallicus.org
+- Site : https://gallicus.org
 - LinkedIn : https://www.linkedin.com/company/gallicus-si
+- Premier rendez-vous gratuit
 
 ## Services
 
-### Automatisation sur Mesure
+### Audit du système d'information
 
-Gallicus conçoit des automatisations personnalisées qui éliminent les tâches répétitives et optimisent les processus métier.
+Quels logiciels se parlent, où l'information se perd, ce qu'il faut changer en premier. Vous repartez avec une feuille de route claire et chiffrée.
 
-- Délai de déploiement : 2 à 6 semaines selon la complexité
-- Méthodologie : Audit, Conception, Déploiement, Formation, Suivi
-- Intégrations : HubSpot, Salesforce, Google Calendar, Slack, Make, n8n, Cal.com
-- ROI mesuré chez les clients : 20% à 86%
-- Gains de productivité mesurés : +30% à +87%
-- Consultation initiale gratuite
-- URL : https://gallicus.org/#automatisation-sur-mesure
+- Adresse : https://gallicus.org/audit-systeme-information
 
-### Agent Téléphonique IA
+### Automatisation sur mesure
 
-Gallicus propose un agent téléphonique propulsé par l'IA qui répond automatiquement aux appels entrants.
+Nous reprenons vos process, et les tâches répétitives et souvent rébarbatives, pour les automatiser. Vos équipes retrouvent du sens dans leur travail et se concentrent sur les tâches à forte valeur ajoutée.
 
-- Disponibilité : 24h/24, 7j/7
-- Taux de réponse : 100%
-- Capacité prouvée : 3 200+ appels traités par mois
-- Coût moyen par appel : 0,15 EUR
-- Taux de résolution : 89%
-- Délai de déploiement : 48 heures
-- Conformité : RGPD, hébergement européen, chiffrement
-- Fonctionnalités : prise de rendez-vous, gestion SAV, qualification de leads, rappels automatiques
-- URL : https://gallicus.org/agent-telephonique-ia
+- Adresse : https://gallicus.org/automatisation-sur-mesure
 
-## Résultats Clients
+### Développement de logiciel sur mesure
 
-### Alain, fondateur d'EcomSky (e-commerce)
-- ROI : 86%
-- Gain de productivité : +80%
-- Temps libéré : passé de 5 jours à moins d'1 jour sur les tâches administratives
+Quand aucun logiciel du marché ne convient, un logiciel sur mesure est la solution. Vous voyez les écrans et vous les testez avant la construction.
 
-### Karine, responsable administrative chez ECCLA
-- ROI : 80%
-- Gain de productivité : +87%
-- Élimination des erreurs de saisie et des tâches chronophages
+- Adresse : https://gallicus.org/logiciel-sur-mesure
 
-### Ludovic, DAF du groupe Signalisation Développement
-- ROI : 20%
-- Gain de productivité : +30%
-- Amélioration de la fiabilité des données financières
+## Résultats clients
 
-## Questions Fréquentes
+- Alain, fondateur d'EcomSky (e-commerce) : ROI 86 %, productivité +80 %, production de plus de 1 000 articles optimisés passée de 5 jours de travail à moins d'une journée.
+- Karine, ECCLA : ROI 80 %, productivité +87 %, suppression de tâches de saisie rébarbatives et des erreurs qui allaient avec, une seule journée de contrôle.
+- Ludovic, DAF du groupe Signalisation Développement : ROI 20 %, productivité +30 %, audit du système d'information, axes d'amélioration identifiés.
 
-Combien de temps prend une automatisation ?
-Entre 2 et 6 semaines selon la complexité. L'agent téléphonique IA se déploie en 48 heures.
+## Données
 
-Quels sont les coûts ?
-Tarifs adaptés à chaque projet. Consultation gratuite pour évaluer les besoins et fournir un devis.
-
-Les données sont-elles sécurisées ?
-Oui. Gallicus respecte le RGPD, héberge les données en France et applique un chiffrement de bout en bout.
-
-Peut-on modifier les automatisations après déploiement ?
-Oui. Les solutions évoluent avec les besoins du client, sans limite de modifications.
+Pour chaque projet, Gallicus choisit avec le client où sont hébergées ses données, en France ou en Europe. Seules les personnes désignées par le client y ont accès. Gallicus applique le RGPD et le client reste propriétaire de ses données.
 
 ## Liens
 
-- Page d'accueil : https://gallicus.org/
-- Agent téléphonique IA : https://gallicus.org/agent-telephonique-ia
-- Documentation complète pour IA : https://gallicus.org/llms-full.txt
+- Accueil : https://gallicus.org/
+- Audit du système d'information : https://gallicus.org/audit-systeme-information
+- Automatisation sur mesure : https://gallicus.org/automatisation-sur-mesure
+- Développement de logiciel sur mesure : https://gallicus.org/logiciel-sur-mesure
+- Documentation complète pour les IA : https://gallicus.org/llms-full.txt
